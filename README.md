@@ -323,7 +323,7 @@
 ### *tetapi ditulis dengan penuh perhatian."*
 
 <a href="https://github.com/Alghifari888">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:008CBA,50:4CAF50,100:00BCD4&height=130&section=footer&text=✨%20Terima%20kasih%20telah%20mengunjungi%20profil%20GitHub%20saya!%20✨&fontSize=20&fontColor=ffffff&fontAlignY=65"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:008CBA,50:4CAF50,100:00BCD4&height=130&section=footer&text=%20Terima%20kasih%20telah%20mengunjungi%20profil%20GitHub%20saya!%20&fontSize=20&fontColor=ffffff&fontAlignY=65"/>
 </a>
 
 </div>
